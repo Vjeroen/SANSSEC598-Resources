@@ -1,5 +1,5 @@
 ## SEC598.1: Foundations of GenAI, LLMs, & Security Automation
-https://www.one-tab.com/page/l5NWSxS0SJ-qDGofXOFjww
+https://www.one-tab.com/page/anO3J9S3Q_2cQpyDNFA0UQ
 
 ## SEC598.2: Security Automation Engineering & AI Workflows
 https://www.one-tab.com/page/53TokTNlRo-YiyKqBJk28Q
